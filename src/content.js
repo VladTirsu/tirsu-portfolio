@@ -132,9 +132,15 @@ Object.assign(projects[2], {
 });
 
 Object.assign(projects[3], {
-  title: 'Coming soon',
-  category: 'In progress',
-  locked: true,
+  title: 'AI Ethics Hackathon',
+  cover: 'Timișoara, Romania / 2026',
+  category: 'AI ethics & web development',
+  year: '2026',
+  client: '',
+  role: 'Hackathon team member',
+  software: '',
+  description: 'At a 2026 hackathon in Timișoara, Romania, my team built a web platform where teenagers could talk about their mental health anonymously without having to share personal information. We didn’t win, but working together to turn an idea about AI ethics and privacy into a website was a milestone for me.',
+  images: [],
 });
 
 export const skills = [
